@@ -18,11 +18,11 @@
 ## More Information about chat widget
 
 * There are following point wise flow perform in chat conversion.
-    1. [Widget Window](Widget-Window.md)
-    2. [Bot Responses](Bot-responses.md)
-       - [Bot responses with filters](Bot-Response-with-filters.md)
-       - [Actions](Actions.md)
-    3. [Conversion of widget](Conversion-of-widget.md)
+    1. [Widget Window](./Widget-Window.md)
+    2. [Bot Responses](./Bot-responses.md)
+       - [Bot responses with filters](./Bot-Response-with-filters.md)
+       - [Actions](./Actions.md)
+    3. [Conversion of widget](./Conversion-of-widget.md)
     4. API for Widget window
         1. Widget Management
             - [Widget token validation](API/Widget-Token-Validation.md)
