@@ -18,17 +18,17 @@
 ## More Information about chat widget
 
 * There are following point wise flow perform in chat conversion.
-    1. [Widget Window](./Widget-Window.md)
-    2. [Bot Responses](./Bot-responses.md)
-       - [Bot responses with filters](./Bot-Response-with-filters.md)
-       - [Actions](./Actions.md)
-    3. [Conversion of widget](./Conversion-of-widget.md)
+    1. [Widget Window](./Widget-Window)
+    2. [Bot Responses](./Bot-responses)
+       - [Bot responses with filters](./Bot-Response-with-filters)
+       - [Actions](./Actions)
+    3. [Conversion of widget](./Conversion-of-widget)
     4. API for Widget window
         1. Widget Management
-            - [Widget token validation](API/Widget-Token-Validation.md)
-            - [Get Widget Information](API/widget-get.md)
+            - [Widget token validation](API/Widget-Token-Validation)
+            - [Get Widget Information](API/widget-get)
         2. Widget User Management
-            - [Add widget user](API/Add-widget-user.md)
-            - [Get widget user](API/Get-widget-user.md)
-            - [Get all widget Users](API/Get-all-widget-user.md)
-            - [Send response to widget user](API/Send-response-to-widget-user.md)
+            - [Add widget user](API/Add-widget-user)
+            - [Get widget user](API/Get-widget-user)
+            - [Get all widget Users](API/Get-all-widget-user)
+            - [Send response to widget user](API/Send-response-to-widget-user)
